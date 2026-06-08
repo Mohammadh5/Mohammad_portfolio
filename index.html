@@ -1,300 +1,316 @@
 <!DOCTYPE html>
-<html>
-  <html lang="en">
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en">
   <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Tagesschrift&display=swap"
       rel="stylesheet"
     />
-
     <link
       href="https://fonts.googleapis.com/css?family=Lato:300,400,700"
       rel="stylesheet"
       type="text/css"
     />
-
     <link rel="stylesheet" href="general.css" />
     <link rel="stylesheet" href="header.css" />
     <link rel="stylesheet" href="sections.css" />
-    <link rel="stylesheet" href="sidebar.css">
-    <title>Mohammad Hammad</title>
+    <link rel="stylesheet" href="sidebar.css" />
+    <title>Mohammad Hammad — Software Engineer</title>
   </head>
   <body>
-    <!-- star animation-->
-    <div class="stars"></div>
-    <div class="twinkling"></div>
-    <div class="clouds"></div>
-
-    <!--Sidebar-->
-  <nav>
-    <ul class="sidebar" id="sidebar">
-      <li onclick=hideSidebar()><a><img class="close-menu" src="assets/close.svg"></a></li>
-      <li class="home-side"><a href="#home-section">Home</a></li>
-      <li><a href="#about-section">About Me</a></li>
-      <li><a href="#skills-section">Skills</a></li>
-      <li><a href="#project-section">Projects</a></li>
-      <li><a href="#contact-section">Contact Me</a></li>
-     
-    </ul>
-  </nav>
-
-    <!--Header-->
-    <div class="header">
-      <div class="btn-container">
-        <div class="home-btn">
-          <a href="#home-section"> Home </a>
-        </div>
-        <div class="about-btn">
-          <a href="#about-section"> About Me </a>
-        </div>
-        <div class="skills-btn">
-          <a href="#skills-section"> Skills </a>
-        </div>
-        <div class="project-btn">
-          <a href="#project-section"> Projects </a>
-        </div>
-
-        <div class="contact-btn">
-          <a href="#contact-section"> Contact Me </a>
-        </div>
-        <div onclick=showsidebar() class="menu-item">
-          <img src="assets/menu.svg">
-        </div>
-      </div>
-    </div>
-
-   
-
+    <!-- Star animation -->
     <div class="stars"></div>
     <div class="shooting-star"></div>
 
-    <!--home section-->
-    <section id="home-section" class="home-grid">
-      <div class="intro">
-        <h1 class="name-text">Mohammad Hammad</h1>
-        <p class="intro-text">Welcome to my portfolio!</p>
-        <div class="buttons">
-          <a href="assets/Mohammad_Hammad_Resume.pdf" target="_blank">
-            <button class="resume-btn">Resume</button>
-          </a>
-          <a href="#contact-section">
-            <button class="contact-me">Contact Me</button>
-          </a>
-        </div>
-        <a href="https://www.linkedin.com/in/mohammad-hammad-789887361/" target="_blank" >
-          <img class="linkedin-img" src="assets/linkedin.png" />
-        </a>
-        <a href="https://github.com/Mohammadh5" target="_blank">
-          <img class="github-img" src="assets/Github.png" />
-        </a>
-      </div>
-    </section>
+    <!-- Sidebar (mobile) -->
+    <nav>
+      <ul class="sidebar" id="sidebar">
+        <li onclick="hideSidebar()"><a><img class="close-menu" src="assets/close.svg" alt="Close menu"></a></li>
+        <li class="home-side"><a href="#home-section">Home</a></li>
+        <li><a href="#about-section">About</a></li>
+        <li><a href="#experience-section">Experience</a></li>
+        <li><a href="#skills-section">Skills</a></li>
+        <li><a href="#project-section">Projects</a></li>
+        <li><a href="#contact-section">Contact</a></li>
+      </ul>
+    </nav>
 
-    <!--About section-->
-    <section id="about-section" class="about-grid">
-      <div class="about-header">
-        About me
-      </div>
-      <div class="image-section">
-       
-      </div>
-     
-      <div class="about-contents">
-        <img class="moh-img" src="assets/moh-img.jpeg">
-        
-          <div class="education-card">
-            <img class="education-img" src="assets/education-icon.png">
-           <h1>Education</h1>
-           <p>Second Year Student</p>
-           <p>Software Engineering At The University of Western</p>
-          </div>
-
-          <div class="me-card">
-            I'm Mohammad Hammad. I'm someone who enjoys working on things that are structured, logical, and creative. I like learning independently and building things that actually work. I’m 
-            quiet but focused, and I put a lot of effort into projects I care about.
-            I spend a lot of time watching and playing soccer — I support Manchester City. I also play video games. I stay consistent with what I do and always try to improve, whether 
-            it’s in coding, school, or anything else I’m into.
-          </div>
-      </div>
-    
-    </section>
-
-    <!--Skills section-->
-    <section id="skills-section" class="skills-grid">
-      <div class="header-text">
-        Skills
-      </div>
-
-      <div class="skills">
-        <div class="skill-card-1">
-          <img class="css-image" src="assets/css-3.png">
-          <div class="tooltip">
-            <h1 class="skill-level">
-              Expirienced
-            </h1>
-
-          </div>
-        </div>
-        <div class="skill-card-2">
-          <img class="html-image" src="assets/html-5.png">
-          <div class="tooltip">
-            <h1 class="skill-level">
-              Expirienced
-            </h1>
-
-          </div>
-        </div>
-        <div class="skill-card-3">
-          <img class="javascript-image" src="assets/javascript.webp">
-          <div class="tooltip">
-            <h1 class="skill-level">
-              Expirienced
-            </h1>
-
-          </div>
-        </div>
-        <div class="skill-card-4">
-          <img class="java-image" src="assets/java.png">
-          <div class="tooltip">
-            <h1 class="skill-level">
-              Expirienced
-            </h1>
-
-          </div>
-        </div>
-        <div class="skill-card-5">
-          <img class="c-sharp-image" src="assets/Csharp_Logo.png">
-          <div class="tooltip">
-            <h1 class="skill-level">
-              Intermediate
-            </h1>
-
-          </div>
-        </div>
-        <div class="skill-card-6">
-          <img class="sql-image" src="assets/sql-img.png">
-          <div class="tooltip">
-            <h1 class="skill-level">
-              intermediate
-            </h1>
-
-          </div>
+    <!-- Header -->
+    <header class="header">
+      <div class="btn-container">
+        <div class="home-btn"><a href="#home-section">Home</a></div>
+        <div class="about-btn"><a href="#about-section">About</a></div>
+        <div class="experience-btn"><a href="#experience-section">Experience</a></div>
+        <div class="skills-btn"><a href="#skills-section">Skills</a></div>
+        <div class="project-btn"><a href="#project-section">Projects</a></div>
+        <div class="contact-btn"><a href="#contact-section">Contact</a></div>
+        <div onclick="showsidebar()" class="menu-item">
+          <img src="assets/menu.svg" alt="Open menu">
         </div>
       </div>
-    </section>
+    </header>
 
-    <!--Projects Section-->
-    <section id="project-section" class="project-grid">
-      <div class="project-header">
-        Projects
-      </div>
-      <div class="project-cards">
-        <div class="card-1">
-          <img class="project-image" src="assets/iGlobal-img.png">
-          <div class="card-body">
-            <h1 class="card-title">
-              iGlobal Real Estate Managment System
-            </h1>
-            <p class="card-languages">
-              Java, JavaFx, FXML, JDBC, DerbyDB
-            </p>
-            <a href="https://github.com/Mohammadh5" target="_blank">
-              <button class="github-btn">
-                Github
-              </button>
+    <main>
+      <!-- Hero -->
+      <section id="home-section" class="home-grid fade-in">
+        <div class="intro">
+          <p class="greeting">Hi, I'm</p>
+          <h1 class="name-text">Mohammad Hammad</h1>
+          <p class="intro-text">Software Engineering @ Western University</p>
+          <p class="intro-sub">I build full-stack apps, ship real products, and care about clean, purposeful code.</p>
+          <div class="buttons">
+            <a href="assets/Mohammad-Hammad.pdf" target="_blank">
+              <button class="resume-btn">Resume</button>
+            </a>
+            <a href="#contact-section">
+              <button class="contact-me">Contact Me</button>
+            </a>
+          </div>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/mohammad-b-hammad" target="_blank" aria-label="LinkedIn">
+              <img class="linkedin-img" src="assets/linkedin.png" alt="LinkedIn" />
+            </a>
+            <a href="https://github.com/Mohammadh5" target="_blank" aria-label="GitHub">
+              <img class="github-img" src="assets/Github.png" alt="GitHub" />
             </a>
           </div>
         </div>
+      </section>
 
-        <div class="card-2">
-          <img class="project-image" src="assets/airplane-img.png">
-          <div class="card-body">
-            <h1 class="card-title">
-             Airplane Managment System
-            </h1>
-            <p class="card-languages">
-              Java, Data Structures and Algorithms
+      <!-- About -->
+      <section id="about-section" class="about-grid fade-in">
+        <h2 class="section-header">About Me</h2>
+        <div class="about-contents">
+          <img class="moh-img" src="assets/moh-img.jpeg" alt="Mohammad Hammad">
+          <div class="about-cards-row">
+            <div class="education-card">
+              <img class="education-img" src="assets/education-icon.png" alt="Education">
+              <h3>Education</h3>
+              <p class="edu-degree">B.Eng. Software Engineering</p>
+              <p class="edu-school">Western University, London ON</p>
+              <p class="edu-date">Sep 2023 — Apr 2027 (expected)</p>
+            </div>
+            <div class="me-card">
+              <h3>Who I Am</h3>
+              <p>
+                I like building things that actually work — structured, logical, and creative. I learn independently, stay focused, and put real effort into projects I care about.
+              </p>
+              <p>
+                Outside of coding: I watch and play soccer (Man City), swim, follow the NHL, and play chess. I stay consistent and always try to improve.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section id="experience-section" class="experience-grid fade-in">
+        <h2 class="section-header">Experience</h2>
+        <div class="experience-cards">
+          <div class="experience-card">
+            <div class="exp-header">
+              <h3>Software Engineer Intern</h3>
+              <span class="exp-company">Playtoon IT, Inc.</span>
+              <span class="exp-date">Nov 2025 — Feb 2026 &middot; Remote</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Built reusable React + TypeScript components for creator tools and analytics dashboards, standardizing patterns with TailwindCSS</li>
+              <li>Integrated frontend with backend APIs for story data, user profiles, and content syncing</li>
+              <li>Collaborated with backend engineers to ship interactive creator features to live users</li>
+            </ul>
+          </div>
+          <div class="experience-card">
+            <div class="exp-header">
+              <h3>Software Engineer Intern</h3>
+              <span class="exp-company">Paidwork</span>
+              <span class="exp-date">Sep 2025 — Dec 2025 &middot; Remote</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Converted Figma designs into accessible, production-ready React components; improved layout consistency and mobile responsiveness</li>
+              <li>Refined UX flows and resolved frontend performance issues during agile sprints, clearing pre-release blockers</li>
+              <li>QA'd features across Chrome, Safari, Firefox, and mobile breakpoints</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills-section" class="skills-grid fade-in">
+        <h2 class="section-header">Skills</h2>
+        <div class="skills-groups">
+          <div class="skill-group">
+            <h3>Languages</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">C</span>
+              <span class="skill-tag">C#</span>
+              <span class="skill-tag">TypeScript</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">SQL</span>
+              <span class="skill-tag">HTML/CSS</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Frameworks</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">React</span>
+              <span class="skill-tag">Node.js</span>
+              <span class="skill-tag">Express</span>
+              <span class="skill-tag">Socket.io</span>
+              <span class="skill-tag">JavaFX</span>
+              <span class="skill-tag">TailwindCSS</span>
+              <span class="skill-tag">JDBC</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Cloud & DevOps</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">AWS (EC2)</span>
+              <span class="skill-tag">Docker</span>
+              <span class="skill-tag">GitHub Actions</span>
+              <span class="skill-tag">Nginx</span>
+              <span class="skill-tag">Linux (Ubuntu/Bash)</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Tools</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">Vite</span>
+              <span class="skill-tag">Jira</span>
+              <span class="skill-tag">PostHog</span>
+              <span class="skill-tag">Anthropic SDK</span>
+              <span class="skill-tag">JetBrains IDEs</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="project-section" class="project-grid fade-in">
+        <h2 class="section-header">Projects</h2>
+
+        <!-- DeenDuel — headline project -->
+        <div class="headline-project">
+          <div class="headline-image">
+            <img src="assets/image.png" alt="DeenDuel — Real-Time Islamic Trivia App">
+          </div>
+          <div class="headline-body">
+            <div class="headline-top">
+              <h3>DeenDuel</h3>
+              <span class="live-badge">LIVE ON APP STORE</span>
+            </div>
+            <p class="headline-subtitle">Real-Time 1v1 Islamic Trivia</p>
+            <p class="headline-desc">
+              Head-to-head trivia with quick-match queues, private rooms via shareable codes, and bot fallback. Socket.io matchmaking with isolated game rooms, 10-round progressive difficulty, and time-based scoring. Built-in AI tutor (Anthropic SDK) generates explanations for missed questions and custom quizzes. Bilingual English/Arabic, 100 questions across 5 categories, PostHog-tracked funnels and retention.
             </p>
-            <a href="https://github.com/Mohammadh5" target="_blank">
-              <button class="github-btn">
-                Github
-              </button>
-            </a>
+            <div class="headline-tech">
+              <span class="skill-tag">React</span>
+              <span class="skill-tag">Vite</span>
+              <span class="skill-tag">Node.js</span>
+              <span class="skill-tag">Express</span>
+              <span class="skill-tag">Socket.io</span>
+              <span class="skill-tag">Anthropic SDK</span>
+            </div>
+            <div class="headline-links">
+              <a href="https://deenduel.com" target="_blank" class="project-link">Visit Site</a>
+              <a href="https://apps.apple.com/ca/app/deen-duel/id6761600757" target="_blank" class="appstore-link">
+                App Store
+              </a>
+            </div>
           </div>
         </div>
 
-        
-        <div class="card-3">
-          <img class="project-image" src="assets/game-img.png">
-          <div class="card-body">
-            <h1 class="card-title">
-             3D RPG Game
-            </h1>
-            <p class="card-languages">
-              C#, Unity
-            </p>
-            <a href="https://github.com/Mohammadh5" target="_blank">
-              <button class="github-btn">
-                Github
-              </button>
+        <!-- Other projects -->
+        <div class="project-cards">
+          <div class="project-card-v2">
+            <h3>NutriScan AI</h3>
+            <p class="card-desc">Computer-vision nutrition platform: canvas-based capture, mirroring, resize, and preprocessing feeding AI inference. Dynamic grocery recommender factoring budget, dietary preferences, and Ontario-specific pricing.</p>
+            <div class="card-tech">
+              <span class="skill-tag">React</span>
+              <span class="skill-tag">TypeScript</span>
+              <span class="skill-tag">Tailwind CSS</span>
+            </div>
+          </div>
+
+          <div class="project-card-v2">
+            <h3>Role-Based Learning Platform</h3>
+            <p class="card-desc">Full-stack web app with JWT auth and middleware-enforced access control for Student, TA, and Admin roles. Deployed to AWS EC2 Ubuntu with Nginx; RESTful APIs for course content, users, and role-scoped workflows.</p>
+            <div class="card-tech">
+              <span class="skill-tag">AWS (EC2)</span>
+              <span class="skill-tag">React</span>
+              <span class="skill-tag">Node.js</span>
+              <span class="skill-tag">JWT</span>
+              <span class="skill-tag">Nginx</span>
+            </div>
+          </div>
+
+          <div class="project-card-v2">
+            <h3>iGlobal Real Estate Management</h3>
+            <p class="card-desc">Full-stack JavaFX desktop app with role-based auth (Agent, Executive, Admin). Relational schemas and persistence for properties, accounts, and transaction records with referential integrity.</p>
+            <div class="card-tech">
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">JavaFX</span>
+              <span class="skill-tag">FXML</span>
+              <span class="skill-tag">JDBC</span>
+              <span class="skill-tag">DerbyDB</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact-section" class="contact-grid fade-in">
+        <h2 class="section-header">Contact Me</h2>
+        <div class="contact-card">
+          <a href="mailto:mohammadhb151@gmail.com" class="email-link">
+            mohammadhb151@gmail.com
+          </a>
+          <div class="contact-socials">
+            <a href="https://www.linkedin.com/in/mohammad-b-hammad" target="_blank" aria-label="LinkedIn">
+              <img class="linkedin-img" src="assets/linkedin.png" alt="LinkedIn" />
+            </a>
+            <a href="https://github.com/Mohammadh5" target="_blank" aria-label="GitHub">
+              <img class="github-img" src="assets/Github.png" alt="GitHub" />
             </a>
           </div>
         </div>
+      </section>
+    </main>
 
-      </div>
-    </section>
-
-    <section id="contact-section" class="contact-grid">
-      <div class="contact-header">
-        Contact Me
-      </div>
-      <div class="contact-card">
-        <a href="mailto:mohammadbh151@gmail.com" >
-          <div class="email-section">
-            <p>Email: Mohammadbh151@gmail.com</p> 
-           </div>
-        </a>
-        
-        <div class="images">
-          <a href="https://www.linkedin.com/in/mohammad-hammad-789887361/" target="_blank" >
-            <img class="linkedin-img" src="assets/linkedin.png" />
-          </a>
-          <a href="https://github.com/Mohammadh5" target="_blank">
-            <img class="github-img" src="assets/Github.png" />
-          </a>
-        </div>
-      </div>
-    </section>
     <footer>
-      <p>Mohammad Hammad</p>
+      <div class="footer-content">
+        <p class="footer-name">Mohammad Hammad</p>
+        <p class="footer-copy">&copy; 2026 All Rights Reserved</p>
+      </div>
     </footer>
-
 
     <script>
       function showsidebar() {
-    const sidebar = document.querySelector('.sidebar');
-    sidebar.style.display = 'flex';
-  }
+        document.querySelector('.sidebar').style.display = 'flex';
+      }
 
-  function hideSidebar() {
-    const sidebar = document.querySelector('.sidebar');
-    sidebar.style.display = 'none';
-  }
+      function hideSidebar() {
+        document.querySelector('.sidebar').style.display = 'none';
+      }
 
-  // Run only after the page is fully loaded
-  window.onload = function () {
-    // Hide sidebar when any link inside it is clicked
-    document.querySelectorAll('#sidebar a').forEach(link => {
-      link.addEventListener('click', () => {
-        hideSidebar();
-      });
-    });
-  };
+      window.onload = function () {
+        document.querySelectorAll('#sidebar a').forEach(link => {
+          link.addEventListener('click', () => hideSidebar());
+        });
+
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) entry.target.classList.add('visible');
+          });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+      };
     </script>
-
   </body>
 </html>

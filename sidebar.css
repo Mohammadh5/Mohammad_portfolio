@@ -1,97 +1,84 @@
-*{
-  margin: 0;
-  padding: 0;
-}
-
-nav{
+nav {
   background-color: black;
-
 }
 
-nav ul{
+nav ul {
   width: 100%;
   list-style: none;
   display: flex;
-  flex-direction: flex-end;
-  justify-content: flex-end;
-  align-items: center;
+  flex-direction: column;
+  align-items: flex-start;
 }
 
-nav li{
-  height: 50px;
+nav li {
+  width: 100%;
 }
 
-nav a{
-  height: 100%;
-  padding: 10px 20px 10px 20px;
+nav a {
+  display: block;
+  padding: 12px 20px;
   text-decoration: none;
-  align-items: center;
   color: white;
-  transition: background-color 1s, border-radius 0.5s, color 0.5s ease-in-out;
-  font-family: Tagesschrift, Arial; /* Font family */
+  font-family: Tagesschrift, Arial;
+  font-size: 15px;
+  transition: background-color 0.3s, color 0.3s ease;
 }
 
-nav a:hover{
+nav a:hover {
   background-color: rgba(144, 238, 144, 0.8);
-  border-radius: 5px;
-  cursor: pointer;
-  text-decoration: underline;
   color: black;
 }
 
-.sidebar{
+.sidebar {
   position: fixed;
   top: 0;
   right: 0;
   height: 100vh;
-  width: 150px;
+  width: 180px;
   z-index: 999;
-  background-color: black;
+  background: rgba(0, 0, 0, 0.95);
+  backdrop-filter: blur(12px);
   display: none;
   flex-direction: column;
-  align-items: flex-start;
-  justify-content: flex-start;
-  padding-top: 20px;
-  
+  padding-top: 16px;
 }
 
-.sidebar li{
-  width: 100%;
+.close-menu {
+  cursor: pointer;
+  width: 20px;
 }
 
-.sidebar a{
-  width: 100%;
-}
-.menu-item{
+.menu-item {
   display: none;
+  cursor: pointer;
 }
-@media(max-width: 750px) {
-  .menu-item{
+
+.menu-item img {
+  width: 24px;
+  height: 24px;
+}
+
+@media (max-width: 750px) {
+  .menu-item {
     display: block;
   }
-  .btn-container {
-    align-items: end;
-  }
-  .home-btn, .about-btn, .project-btn, .contact-btn, .skills-btn {
+  .home-btn, .about-btn, .experience-btn, .project-btn, .contact-btn, .skills-btn {
     display: none;
   }
 }
 
-@media(max-width: 400px) {
-  .sidebar{
-   width: 100%;
+@media (max-width: 400px) {
+  .sidebar {
+    width: 100%;
   }
- 
 }
 
-.home-side a{
+.home-side a {
   background-color: rgba(144, 238, 144, 0.8);
-  border-radius: 5px;
+  color: black;
 }
 
-.home-side a:hover{
-  background-color: black;
+.home-side a:hover {
+  background-color: transparent;
   color: rgba(144, 238, 144, 0.8);
- 
 }
-

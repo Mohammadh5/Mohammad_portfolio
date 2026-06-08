@@ -2,29 +2,63 @@ html {
   scroll-behavior: smooth;
 }
 
-body {
+* {
+  box-sizing: border-box;
   margin: 0;
-  align-content: center;
+  padding: 0;
 }
-
-html, body {
-  overflow-x: hidden; /*Prevents horizontal scroll */
-}
-
-
-section {
-  min-height: 100vh; /* makes each section take up the whole screen */
-  scroll-margin-top: 80px; /* offset for fixed nav if needed */
-  background-color: black;
-  
-}
-
 
 body {
   min-height: 100vh;
-  background: linear-gradient(to bottom, #0b0b2b, #1b2735 70%, #090a0f);
+  background: #000;
+  color: white;
+  font-family: Lato, Arial, sans-serif;
 }
 
+html, body {
+  overflow-x: hidden;
+}
+
+section {
+  padding: 80px 24px;
+  scroll-margin-top: 60px;
+}
+
+/* Consistent section headers */
+.section-header {
+  font-size: clamp(32px, 5vw, 48px);
+  font-family: Tagesschrift, Arial;
+  text-align: center;
+  margin-bottom: 40px;
+  color: white;
+}
+
+/* Fade-in on scroll */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Skill tags — reused across skills + projects */
+.skill-tag {
+  display: inline-block;
+  padding: 4px 12px;
+  font-size: 13px;
+  font-family: Lato, Arial, sans-serif;
+  border: 1px solid rgba(144, 238, 144, 0.3);
+  border-radius: 20px;
+  color: rgba(144, 238, 144, 0.9);
+  background: rgba(144, 238, 144, 0.06);
+  white-space: nowrap;
+}
+
+/* Stars */
 .stars {
   width: 1px;
   height: 1px;
@@ -46,54 +80,6 @@ body {
   animation: twinkle 8s infinite linear;
 }
 
-.shooting-star {
-  position: absolute;
-  width: 100px;
-  height: 2px;
-  background: linear-gradient(90deg, rgb(255, 255, 255), transparent);
-  animation: shoot 3s infinite ease-in;
-}
-
-.shooting-star:nth-child(1) {
-  top: 20%;
-  left: -100px;
-  animation-delay: 0s;
-}
-
-.shooting-star:nth-child(2) {
-  top: 35%;
-  left: -100px;
-  animation-delay: 1s;
-}
-
-.shooting-star:nth-child(3) {
-  top: 50%;
-  left: -100px;
-  animation-delay: 2s;
-}
-
-@keyframes twinkle {
-  0%,
-  100% {
-    opacity: 0.8;
-  }
-  50% {
-    opacity: 0.4;
-  }
-}
-
-@keyframes shoot {
-  0% {
-    transform: translateX(0) translateY(0) rotate(25deg);
-    opacity: 1;
-  }
-  100% {
-    transform: translateX(100vw) translateY(50vh) rotate(25deg); /* Reduced to 100vw */
-    opacity: 0;
-  }
-}
-
-/* Additional twinkling stars with different animation timing */
 .stars::after {
   content: "";
   position: absolute;
@@ -110,16 +96,47 @@ body {
   animation: twinkle 6s infinite linear reverse;
 }
 
-footer{
-  color: white;
-  text-align: center;
-  padding: 10px;
-  font-size: 20px;
-  font-family: Tagesschrift, Arial;
-
+.shooting-star {
+  position: absolute;
+  width: 100px;
+  height: 2px;
+  background: linear-gradient(90deg, white, transparent);
+  animation: shoot 3s infinite ease-in;
+  top: 20%;
+  left: -100px;
 }
 
+@keyframes twinkle {
+  0%, 100% { opacity: 0.8; }
+  50% { opacity: 0.4; }
+}
 
+@keyframes shoot {
+  0% {
+    transform: translateX(0) translateY(0) rotate(25deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(100vw) translateY(50vh) rotate(25deg);
+    opacity: 0;
+  }
+}
 
+/* Footer */
+footer {
+  text-align: center;
+  padding: 30px 20px;
+  border-top: 1px solid rgba(144, 238, 144, 0.1);
+}
 
+.footer-name {
+  font-size: 18px;
+  font-family: Tagesschrift, Arial;
+  margin: 0 0 4px;
+}
 
+.footer-copy {
+  color: rgba(255, 255, 255, 0.35);
+  font-size: 13px;
+  margin: 0;
+}

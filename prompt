@@ -1,0 +1,100 @@
+I want you to make my portfolio noticeably better — more polished, more focused, less cluttered — AND align all content with my current resume. Work in two phases.
+
+ABOUT ME (source of truth — portfolio should match this):
+
+Name: Mohammad Hammad
+Contact: (548) 888-2627 | mohammadhb151@gmail.com
+Links: linkedin.com/in/mohammad-b-hammad | github.com/Mohammadh5
+Education: Western University, London ON — Bachelor of Software Engineering, Sep 2023 – Apr 2027 (expected)
+Relevant coursework: Operating Systems, Computer Networking, Embedded Systems & Computer Architecture, Human-Computer Interaction, Peer-to-Peer Networking, Data Structures & Algorithms, Software Design, Software Construction
+
+Skills:
+
+- Languages: Java, Python, C, C#, TypeScript, JavaScript, SQL, HTML/CSS
+- Frameworks: React, Node.js, Express, Socket.io, JavaFX, TailwindCSS, JDBC
+- Cloud & DevOps: AWS (EC2), Docker, GitHub Actions, Nginx, Linux (Ubuntu/Bash)
+- Tools: Git, Vite, Jira, PostHog, Anthropic SDK, JetBrains IDEs
+
+Experience:
+
+1. Playtoon IT, Inc. — Software Engineer Intern (Remote, Nov 2025 – Feb 2026)
+   - Built reusable React + TypeScript components for creator tools and analytics dashboards, standardizing design patterns with TailwindCSS
+   - Integrated frontend features with backend APIs for story data, user profiles, and client/server content syncing
+   - Collaborated with backend engineers to ship interactive creator features to live users
+
+2. Paidwork — Software Engineer Intern (Remote, Sep 2025 – Dec 2025)
+   - Converted Figma designs into accessible, production-ready React components; improved layout consistency and mobile responsiveness
+   - Refined UX flows and resolved frontend performance issues during agile sprints, clearing pre-release blockers
+   - QA'd new features across Chrome, Safari, Firefox, and mobile breakpoints
+
+Projects (in this order of prominence):
+
+1. DeenDuel — Real-Time 1v1 Islamic Trivia App (LIVE ON APP STORE) — React, Vite, Node.js, Express, Socket.io, Anthropic SDK
+   - Real-time head-to-head Islamic trivia with quick-match queues, private rooms via shareable codes, and bot fallback
+   - Socket.io live matchmaking + isolated game rooms; 10-round progressive difficulty, time-based scoring
+   - In-app AI tutor (Anthropic SDK) that generates explanations for missed questions and custom quizzes on any Islamic topic
+   - Bilingual (English/Arabic), 100 questions across 5 categories, PostHog for funnels and retention
+   - This is the headline project — give it the most visual weight, App Store badge/link
+
+2. NutriScan AI — React, TypeScript, Tailwind CSS
+   - Computer-vision nutrition platform: canvas-based capture, mirroring, resize, and preprocessing pipeline feeding AI inference on facial/hand features
+   - Dynamic grocery recommender factoring budget, dietary preferences, and Ontario-specific pricing
+
+3. Role-Based Learning Platform — AWS (EC2), React, Node.js, JWT, Nginx
+   - Full-stack web app with JWT auth + middleware-enforced access control for Student, TA, and Admin roles
+   - Deployed to AWS EC2 Ubuntu with Nginx; RESTful APIs for course content, users, and role-scoped workflows
+
+4. iGlobal Real Estate Management System — Java, JavaFX, FXML, JDBC, DerbyDB
+   - Full-stack JavaFX desktop app with role-based auth (Agent, Executive, Admin)
+   - Relational schemas and persistence for properties, accounts, and transaction records with referential integrity
+
+Interests: Soccer, Cars, Swimming, NHL, Chess
+Clubs: Western Founders Network (Software Engineer), Tech for Social Impact
+
+PHASE 1 — AUDIT (do this first, then stop and wait for my approval):
+
+- Explore the codebase and report tech stack, structure, and what each section is doing
+- Compare current portfolio content to the resume above: what's missing, what's stale, what contradicts the resume, what's no longer on the resume and should be removed
+- 5–10 things that feel unnecessary, redundant, dated, or weak — be opinionated. Flag vague copy ("passionate developer"), filler sections, placeholder content, broken links, unused deps, generic AI-looking hero sections, etc.
+- 5–10 concrete improvements ranked by impact
+- Anything you need from me before changing things (screenshots, project demo videos, App Store link for DeenDuel, etc.)
+
+PHASE 2 — IMPROVE (only after I approve the plan):
+
+Content alignment
+
+- Update skills section to exactly match the resume groupings (Languages / Frameworks / Cloud & DevOps / Tools)
+- Update experience section with both Playtoon IT and Paidwork roles using the bullets above (rewrite for web — shorter, punchier than the resume version)
+- Project section in the order above; DeenDuel gets headline treatment with App Store link + bilingual callout + the "live users / PostHog tracked" credibility signal
+- Education section reflects Western, Software Engineering, expected Apr 2027
+- Contact and socials match resume exactly
+- Add coursework if there's a natural spot (don't force it)
+- Cut anything not represented on the resume unless it's clearly portfolio-only (e.g. blog, about copy)
+
+Content quality
+
+- Tighten copy: specific over generic, show don't tell, active voice, no buzzwords
+- Each project answers: what is it, what I built, what tech, what was the outcome
+- Make the DeenDuel "live on App Store" status unmissable
+
+Design
+
+- Clearer typographic scale, more consistent spacing, more whitespace, restrained palette
+- Make it feel intentional, not trendy — avoid the generic "AI-generated portfolio" look (giant gradient hero + three feature cards + identical project tiles)
+- Strong, consistent focus and hover states
+
+Technical
+
+- Responsive: verify mobile, tablet, desktop breakpoints
+- Accessibility: semantic HTML, alt text, WCAG AA contrast, keyboard nav, visible focus
+- Performance: optimize images, lazy-load below the fold, drop unused CSS/JS, check Lighthouse
+
+Process rules
+
+- Small logical commits with clear messages
+- Brief summary after each meaningful change
+- If you need input (which project image to use, missing assets, App Store URL) — pause and ask, don't invent placeholders
+- Don't add dependencies unless they clearly earn their weight
+- Don't refactor for the sake of refactoring
+- Keep the personality that's already there — sharpen it, don't sand it down
+- End with a punch-list of anything still needing human attention (copy I should approve, photos to swap, links to update)
