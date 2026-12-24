@@ -416,7 +416,7 @@ main > .hero {
   text-align: center;
 }
 
-.status {
+.greeting {
   margin-bottom: 14px;
   color: var(--green);
 }
